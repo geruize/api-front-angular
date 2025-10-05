@@ -1,0 +1,140 @@
+/* src/app/pages/clientes-list/clientes-list.component.scss */
+.container {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin: 24px auto;
+  max-width: 1100px;
+  background: #f7f7f7;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar {
+  width: 220px;
+  background-color: #0277bd;
+  color: white;
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  height: 100%;
+}
+
+.sidebar a {
+  color: white;
+  font-size: 18px;
+  text-decoration: none;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.sidebar a:hover {
+  color: #0288d1;
+}
+
+.main-content {
+  flex-grow: 1;
+  padding: 20px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+h1 {
+  font-size: 28px;
+  color: #0288d1;
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  margin-top: 0; /* Eliminar el margen superior */
+}
+
+h1 .back-button {
+  background-color: #0288d1;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  text-decoration: none;
+  font-size: 14px; /* Reducir tamaño */
+}
+
+h1 .back-button:hover {
+  background-color: #01579b;
+}
+
+.toolbar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  justify-content: flex-start;
+}
+
+.btn {
+  padding: 8px 16px;
+  border: 1px solid #0277bd;
+  background: #0288d1;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 8px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.btn:hover {
+  background-color: #01579b;
+  border-color: #01579b;
+}
+
+.btn-small {
+  padding: 6px 12px;
+  font-size: 14px;
+}
+
+.btn-danger {
+  background-color: #d32f2f;
+  border-color: #d32f2f;
+}
+
+.btn-danger:hover {
+  background-color: #c62828;
+}
+
+.error {
+  color: #d32f2f;
+  font-size: 14px;
+}
+
+.tabla {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tabla th, .tabla td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+  font-size: 16px;
+}
+
+.tabla th {
+  background-color: #0288d1;
+  color: white;
+  text-transform: uppercase;
+}
+
+.tabla tr:hover {
+  background-color: #f1f1f1;
+}
+
+.empty {
+  color: #666;
+  font-size: 16px;
+}

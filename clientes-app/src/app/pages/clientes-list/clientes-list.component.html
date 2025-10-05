@@ -1,0 +1,48 @@
+<!-- src/app/pages/clientes-list/clientes-list.component.html -->
+<div class="container">
+  <div class="sidebar">
+    <a routerLink="/clientes">Listado</a>
+    <a routerLink="/clientes/nuevo">Nuevo</a>
+  </div>
+
+  <div class="main-content">
+    <h1>
+      Aplicación con Angular + API
+      <a class="back-button" routerLink="/clientes">Regresar</a>
+    </h1>
+
+    <div class="toolbar">
+      <a routerLink="/clientes/nuevo" class="btn btn-primary">+ Nuevo</a>
+      <button class="btn" (click)="cargar()">↻ Recargar</button>
+    </div>
+
+    <div *ngIf="cargando">Cargando...</div>
+    <div *ngIf="error" class="error">{{ error }}</div>
+
+    <table class="tabla" *ngIf="!cargando && clientes?.length">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Nombre</th>
+          <th>Email</th>
+          <th style="width:240px;">Acciones</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let c of clientes">
+          <td>{{ c.id }}</td>
+          <td>{{ c.nombre }}</td>
+          <td>{{ c.email }}</td>
+          <td>
+            <a [routerLink]="['/clientes', c.id]" class="btn btn-small">Editar</a>
+            <button class="btn btn-small btn-danger" (click)="eliminar(c.id)">Eliminar</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div *ngIf="!cargando && !clientes?.length" class="empty">
+      No hay clientes registrados.
+    </div>
+  </div>
+</div>
